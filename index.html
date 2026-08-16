@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Litt Mer Kontroll lager praktiske løsninger som gjør hverdagen litt enklere, uten mer krav eller perfekte rutiner."
+    />
+    <meta name="theme-color" content="#f7f2ea" />
+    <title>Litt Mer Kontroll — Gjør hverdagen litt enklere</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Hopp til innholdet</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Litt Mer Kontroll, gå til toppen">
+          Litt Mer Kontroll
+        </a>
+
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span>Meny</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M4 8h16M4 16h16" />
+          </svg>
+        </button>
+
+        <nav id="primary-navigation" class="primary-navigation" aria-label="Hovedmeny">
+          <a href="#veier">Gjør hverdagen enklere</a>
+          <a href="#gratis">Gratis ressurser</a>
+          <a href="#artikler">Artikler og guider</a>
+          <a href="#butikk">Butikk</a>
+          <a href="#om">Om</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Litt mindre friksjon. Litt mer ro.</p>
+          <h1 id="hero-title">Gjør hverdagen litt enklere.</h1>
+          <p class="hero-lead">
+            Praktiske løsninger som tar litt av jobben, så du slipper å gjøre alt selv.
+          </p>
+          <p class="hero-support">
+            Små systemer som kan gjøre det litt lettere å huske, finne ting og få hverdagen
+            til å flyte – uten mer krav eller perfekte rutiner.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#veier">Se hva som kan hjelpe</a>
+            <a class="text-link" href="#gratis">Utforsk gratis ressurser</a>
+          </div>
+        </div>
+
+        <figure class="hero-image-wrap">
+          <img
+            src="assets/entryway-keys.png"
+            alt="En hånd legger nøklene i en kurv ved inngangsdøren, ved siden av en veske og jakke."
+            width="797"
+            height="574"
+          />
+          <figcaption>En fast plass betyr én ting mindre du trenger å huske.</figcaption>
+        </figure>
+      </section>
+
+      <section id="veier" class="section pathways" aria-labelledby="pathways-title">
+        <div class="shell">
+          <div class="section-heading narrow-heading">
+            <p class="eyebrow">Start der det merkes</p>
+            <h2 id="pathways-title">Hva vil du gjøre litt enklere?</h2>
+            <p>Velg det som tar mest energi akkurat nå. Du trenger ikke fikse alt på én gang.</p>
+          </div>
+
+          <div class="pathway-grid" role="group" aria-label="Tre områder du kan gjøre enklere">
+            <button class="pathway-card is-selected" type="button" data-path="remember" aria-pressed="true">
+              <span class="card-number" aria-hidden="true">01</span>
+              <span class="pathway-copy">
+                <strong>Husk det viktigste</strong>
+                <span>
+                  Noen tips og løsninger som kanskje ikke gjør at du aldri glemmer noe igjen –
+                  men som kan gjøre det litt mer sannsynlig at du får med deg det viktigste.
+                </span>
+              </span>
+              <span class="card-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="pathway-card" type="button" data-path="find" aria-pressed="false">
+              <span class="card-number" aria-hidden="true">02</span>
+              <span class="pathway-copy">
+                <strong>Finn tingene dine lettere</strong>
+                <span>
+                  Når tingene har en naturlig plass som faktisk fungerer i hverdagen, blir det
+                  mindre leting og færre frustrerende avbrytelser.
+                </span>
+              </span>
+              <span class="card-arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="pathway-card" type="button" data-path="routines" aria-pressed="false">
+              <span class="card-number" aria-hidden="true">03</span>
+              <span class="pathway-copy">
+                <strong>Få rutinene til å samarbeide litt bedre med deg</strong>
+                <span>
+                  Reduser antall unødvendige valg, så kan hverdagen bli litt lettere å
+                  håndtere. Ett steg av gangen.
+                </span>
+              </span>
+              <span class="card-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <article id="liten-seier" class="small-win" aria-live="polite">
+            <div class="small-win-label">Prøv dette først</div>
+            <div class="small-win-content">
+              <h3 id="path-title">Samle det som må med, på ett sted.</h3>
+              <p id="path-description">
+                Velg en plass du vet du vil gå forbi – ikke nødvendigvis den som ser best ut.
+              </p>
+              <p id="path-reason" class="reason">
+                <strong>Hvorfor det kan hjelpe:</strong> En fast plass betyr én ting mindre du
+                trenger å huske.
+              </p>
+            </div>
+            <button class="button button-soft path-action" type="button" data-open-dialog="resource-dialog">
+              Åpne den gratis guiden
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section id="gratis" class="section resource-section" aria-labelledby="resource-title">
+        <div class="shell resource-layout">
+          <div class="resource-copy">
+            <p class="eyebrow">Gratis og uten påmelding</p>
+            <h2 id="resource-title">Ut-døren-stasjonen</h2>
+            <p class="large-copy">
+              En liten guide til å samle tingene som skal bli med, der du faktisk går ut.
+            </p>
+            <p>
+              Ingen ny morgenrutine du må mestre. Ingen nye systemer du må huske å bruke.
+              Bare en fast plass for det som skal bli med.
+            </p>
+            <button class="button button-primary" type="button" data-open-dialog="resource-dialog">
+              Bruk ressursen gratis
+            </button>
+          </div>
+
+          <div class="resource-preview" aria-label="Forhåndsvisning av Ut-døren-stasjonen">
+            <div class="preview-topline">
+              <span>Litt Mer Kontroll</span>
+              <span>01</span>
+            </div>
+            <h3>Din ut-døren-stasjon</h3>
+            <ol>
+              <li><span>Velg en plass du vet du vil gå forbi.</span></li>
+              <li><span>Samle det du tenker må med.</span></li>
+              <li><span>Gjør det så enkelt å legge ting der at det ikke havner et annet sted.</span></li>
+            </ol>
+            <p>Du skal fungere i hverdagen. Ikke vinne en organiseringskonkurranse.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="artikler" class="section article-section" aria-labelledby="articles-title">
+        <div class="shell">
+          <div class="section-heading heading-row">
+            <div>
+              <p class="eyebrow">Forstå litt mer</p>
+              <h2 id="articles-title">Praktiske muligheter for virkelige dager.</h2>
+            </div>
+            <p>
+              Ingen lange forbedringsplaner. Bare forklaringer, tips og små steg du kan prøve
+              hvis de passer for deg.
+            </p>
+          </div>
+
+          <div class="article-grid">
+            <button class="article-card" type="button" data-article="places">
+              <span class="article-meta">4 min · hjem og organisering</span>
+              <strong>Derfor kan en fast plass fungere bedre enn å stole på hukommelsen.</strong>
+              <span>Les artikkelen <span aria-hidden="true">→</span></span>
+            </button>
+            <button class="article-card" type="button" data-article="hard-days">
+              <span class="article-meta">5 min · hverdagsfriksjon</span>
+              <strong>Organisering som også fungerer på travle dager</strong>
+              <span>Les artikkelen <span aria-hidden="true">→</span></span>
+            </button>
+            <button class="article-card" type="button" data-article="decisions">
+              <span class="article-meta">3 min · enklere rutiner</span>
+              <strong>Færre valg kan gjøre rutinene enklere.</strong>
+              <span>Les artikkelen <span aria-hidden="true">→</span></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="butikk" class="section shop-section" aria-labelledby="shop-title">
+        <div class="shell">
+          <div class="section-heading narrow-heading">
+            <p class="eyebrow">Små løsninger under utvikling</p>
+            <h2 id="shop-title">Produkter må kunne gjøre mer enn å kun se fine ut.</h2>
+            <p>
+              En LMK-løsning skal ha én (eller fire, da) tydelig jobb: spare deg for tid,
+              leting, unødvendige valg og litt mental energi. Hvis ikke, trenger den ikke å ta
+              opp plass hjemme hos deg heller.
+            </p>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-visual product-visual-basket" aria-hidden="true">
+                <span class="basket-rim"></span>
+                <span class="basket-body"></span>
+                <span class="key-shape"></span>
+              </div>
+              <div class="product-copy">
+                <span class="product-status">For å huske det som skal med</span>
+                <h3>Ut-døren-stasjonen</h3>
+                <p>Alt som skal med. Samlet på ett sted.</p>
+                <button class="text-button" type="button" data-product="basket">
+                  Se Ut-døren-stasjonen <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-visual product-visual-labels" aria-hidden="true">
+                <span>Parkeres her</span>
+                <span>Sorter senere</span>
+                <span>Ikke kjøkkenbenken</span>
+              </div>
+              <div class="product-copy">
+                <span class="product-status">For ting uten fast bosted</span>
+                <h3>Parkeringsplassen</h3>
+                <p>For ting som ikke har noe fast bosted.</p>
+                <button class="text-button" type="button" data-product="parking">
+                  Se Parkeringsplassen <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="om" class="section about-section" aria-labelledby="about-title">
+        <div class="shell about-layout">
+          <div>
+            <p class="eyebrow">Hvorfor Litt Mer Kontroll finnes</p>
+            <h2 id="about-title">Hvorfor finnes Litt Mer Kontroll?</h2>
+          </div>
+          <div class="about-copy">
+            <p class="large-copy">
+              Fordi jeg ble ganske lei av å bruke så mye energi på helt vanlige ting.
+            </p>
+            <p>
+              Jeg har brukt mye tid på å prøve å bli flinkere til å huske, planlegge, rydde,
+              starte, avslutte – og gjøre ting på den måten de "skal" gjøres.
+            </p>
+            <p>
+              Etter hvert begynte jeg heller å spørre: Må det egentlig gjøres sånn?
+            </p>
+            <p>
+              For hvis jeg alltid legger nøklene på kjøkkenbenken, hjelper det fint lite at
+              den "riktige" plassen deres er i en skuff i gangen.
+            </p>
+            <p>
+              Og hvis et system bare fungerer når jeg har overskudd, god tid og husker å følge
+              systemet ... vel. Da fungerer det jo ikke spesielt godt de dagene jeg faktisk
+              trenger det.
+            </p>
+            <p>
+              ADHD har gjort mange av disse små friksjonene ekstra tydelige for meg. Men du
+              trenger ikke ha ADHD for å glemme nøklene, miste oversikten, ha en stol™ eller
+              bli lei av å bruke unødvendig mye energi på helt vanlige ting.
+            </p>
+            <p>
+              Litt Mer Kontroll handler derfor ikke om å gjøre deg flinkere til å fungere i
+              systemene.
+            </p>
+            <p>
+              Det handler om å lage systemer som fungerer litt bedre for deg.
+            </p>
+            <p class="founder-signoff">— M</p>
+            <button class="text-button" type="button" data-article="about">
+              Mer om Litt Mer Kontroll <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="nyhetsbrev" class="section newsletter-section" aria-labelledby="newsletter-title">
+        <div class="shell newsletter-panel">
+          <div>
+            <p class="eyebrow">Nyhetsbrev</p>
+            <h2 id="newsletter-title">Ett nyttig steg av gangen.</h2>
+            <p>
+              Praktiske tips, nye løsninger og ting jeg faktisk tror kan gjøre hverdagen litt
+              enklere.
+            </p>
+            <p>
+              Ingen perfekte rutiner. Ingen unødvendige krav. Og ingen e-post bare fordi
+              kalenderen sier at det er tirsdag.
+            </p>
+          </div>
+
+          <form class="newsletter-form" novalidate>
+            <label for="email">E-postadresse</label>
+            <div class="form-row">
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="deg@eksempel.no"
+                aria-describedby="newsletter-note newsletter-message"
+                required
+              />
+              <button class="button button-primary" type="submit">Ja takk</button>
+            </div>
+            <p id="newsletter-note" class="form-note">
+              Meld deg av når du vil. Jeg tar ikke sånt som noen personlig fornærmelse. Lover.
+            </p>
+            <p id="newsletter-message" class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-main">
+        <div>
+          <a class="brand" href="#top">Litt Mer Kontroll</a>
+          <p>Praktiske systemer som gjør hverdagen litt lettere.</p>
+        </div>
+        <div class="footer-links" aria-label="Informasjon">
+          <a href="#om">Om</a>
+          <a href="mailto:kontakt@littmerkontroll.no">Kontakt</a>
+          <button type="button" data-open-dialog="privacy-dialog">Personvern</button>
+          <button type="button" data-open-dialog="accessibility-dialog">Tilgjengelighet</button>
+        </div>
+      </div>
+      <div class="shell footer-bottom">
+        <span>© 2026 Litt Mer Kontroll</span>
+        <span>Laget for virkelige hverdager.</span>
+      </div>
+    </footer>
+
+    <dialog id="resource-dialog" class="site-dialog" aria-labelledby="resource-dialog-title">
+      <div class="dialog-inner">
+        <button class="dialog-close" type="button" aria-label="Lukk dialogen" data-close-dialog>×</button>
+        <p class="eyebrow">Gratis ressurs</p>
+        <h2 id="resource-dialog-title">Lag din ut-døren-stasjon</h2>
+        <p>
+          Ingen ny morgenrutine du må mestre. Ingen nye systemer du må huske å bruke. Bare en
+          fast plass for det som skal bli med.
+        </p>
+        <div class="checklist">
+          <label><input type="checkbox" /> <span>Velg en plass du vet du vil gå forbi.</span></label>
+          <label><input type="checkbox" /> <span>Samle det du tenker må med.</span></label>
+          <label><input type="checkbox" /> <span>Gjør det så enkelt å legge ting der at det ikke havner et annet sted.</span></label>
+        </div>
+        <div class="dialog-note">
+          Du skal fungere i hverdagen. Ikke vinne en organiseringskonkurranse.
+        </div>
+      </div>
+    </dialog>
+
+    <dialog id="content-dialog" class="site-dialog" aria-labelledby="content-dialog-title">
+      <div class="dialog-inner">
+        <button class="dialog-close" type="button" aria-label="Lukk dialogen" data-close-dialog>×</button>
+        <p id="content-dialog-eyebrow" class="eyebrow"></p>
+        <h2 id="content-dialog-title"></h2>
+        <div id="content-dialog-body" class="dialog-body"></div>
+      </div>
+    </dialog>
+
+    <dialog id="privacy-dialog" class="site-dialog" aria-labelledby="privacy-title">
+      <div class="dialog-inner">
+        <button class="dialog-close" type="button" aria-label="Lukk dialogen" data-close-dialog>×</button>
+        <p class="eyebrow">Personvern</p>
+        <h2 id="privacy-title">Samle mindre. Forklar mer.</h2>
+        <p>
+          Denne prototypen sender eller lagrer ingen personopplysninger. Et ferdig nettsted skal
+          bare samle informasjon som er nødvendig, og alltid forklare hvorfor.
+        </p>
+      </div>
+    </dialog>
+
+    <dialog id="accessibility-dialog" class="site-dialog" aria-labelledby="accessibility-title">
+      <div class="dialog-inner">
+        <button class="dialog-close" type="button" aria-label="Lukk dialogen" data-close-dialog>×</button>
+        <p class="eyebrow">Tilgjengelighet</p>
+        <h2 id="accessibility-title">Nettsiden skal fungere på vanskelige dager.</h2>
+        <p>
+          Målet er tydelig språk, god kontrast, store trykkflater, tastaturnavigasjon og minst mulig
+          sensorisk støy. Tilbakemeldinger om hindringer skal alltid tas på alvor.
+        </p>
+      </div>
+    </dialog>
+  </body>
+</html>
